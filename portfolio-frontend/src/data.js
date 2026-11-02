@@ -15,6 +15,14 @@ export const projects = [
         liveUrl: null,
         githubUrl: 'https://github.com/Antsa19/My-First-HTML-project-.git',
     },
+    {
+        id: 3,
+        title: 'Movie App',
+        description: 'A movie review web application built with Laravel. Users can browse and search movies, filter them by genre, and write reviews, while admins manage all the data, reply to reviews, and follow reports in a dashboard.',
+        techStack: 'Laravel,PHP,MySQL,Bootstrap,JavaScript',
+        liveUrl: null,
+        githubUrl: 'https://github.com/Antsa19/movie-app.git',
+    },
 ]
 
 export const skills = [
@@ -26,8 +34,10 @@ export const skills = [
     { name: 'HTML', category: 'Frontend' },
     { name: 'CSS', category: 'Frontend' },
     { name: 'React', category: 'Frontend' },
+    { name: 'Bootstrap', category: 'Frontend' },
     { name: 'Node.js', category: 'Backend' },
     { name: 'Express', category: 'Backend' },
+    { name: 'Laravel', category: 'Backend' },
     { name: 'MySQL', category: 'Database' },
     { name: 'PostgreSQL', category: 'Database' },
     { name: 'Prisma', category: 'Database' },
