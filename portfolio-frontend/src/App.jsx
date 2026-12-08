@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import axios from 'axios'
 import { projects as projectsData, skills as skillsData, publications as publicationsData } from './data'
 import { motion, AnimatePresence } from 'framer-motion'
-import { GitBranch, ExternalLink, Mail, User, Send, Code2, Terminal, Database, Wrench, BookOpen, Phone, CheckCircle, AlertCircle, Loader2, X, Menu } from 'lucide-react'
+import { GitBranch, ExternalLink, Mail, User, Send, Code2, Terminal, Database, Wrench, BookOpen, CheckCircle, AlertCircle, Loader2, X, Menu } from 'lucide-react'
 
 const LinkedinIcon = ({ size = 20 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -507,17 +507,6 @@ export default function App() {
                       <a href="mailto:antsanotiavinaantsa@gmail.com" style={{ color: 'var(--text-primary)', fontWeight: 500, textDecoration: 'none', transition: 'color 0.2s' }}>antsanotiavinaantsa@gmail.com</a>
                     </div>
                   </div>
-
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
-                    <div style={{ width: '48px', height: '48px', borderRadius: '50%', background: 'rgba(139, 92, 246, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--accent-primary)', flexShrink: 0 }}>
-                      <Phone size={20} />
-                    </div>
-                    <div>
-                      <p style={{ margin: 0, color: 'var(--text-muted)', fontSize: '0.9rem' }}>Phone</p>
-                      <a href="tel:+6282230708963" style={{ color: 'var(--text-primary)', fontWeight: 500, textDecoration: 'none', transition: 'color 0.2s' }}>+62 822 3070 8963</a>
-                    </div>
-                  </div>
-
                   <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
                     <div style={{ width: '48px', height: '48px', borderRadius: '50%', background: 'rgba(139, 92, 246, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--accent-primary)', flexShrink: 0 }}>
                       <LinkedinIcon size={20} />
